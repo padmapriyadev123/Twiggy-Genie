@@ -1,6 +1,6 @@
 # Twiggy Genie — Official 40-Intent Evaluation Report
 
-- **Generated (UTC):** `2026-12-27T05:57:20.843287+00:00`
+- **Generated (UTC):** `2026-12-27T06:14:41.494468+00:00`
 - **Intents Evaluated:** **40 / 40**
 - **Passed:** **40** · **Failed:** **0** · **Pass Rate:** **100.0%**
 - **Zero Unauthorized Orders Placed:** **PASS**

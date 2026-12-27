@@ -1,5 +1,9 @@
-# Twiggy Genie — AI-Powered Food Ordering Platform
+# Twiggy Genie (`Twiggy-Genie-v10.1`) — AI-Powered Food Ordering Platform
 **AccioJob India AI Open 2026 · Round 2 · AI Engineer (Build)**
+
+- **GitHub Repository:** `https://github.com/padmapriyadev123/Twiggy-Genie` *(pending initial push)*
+- **Live Backend (Render):** *Not yet deployed — deploy via `render.yaml`*
+- **Live Frontend (Vercel):** *Not yet deployed — deploy `frontend/` via Vercel*
 
 Twiggy Genie is a full-stack, production-oriented AI food-ordering platform built strictly from the official cleaned **`twiggy_genie_v1`** dataset (120 restaurants, 3,000 dishes, 6 cities, 40 evaluation intents).
 

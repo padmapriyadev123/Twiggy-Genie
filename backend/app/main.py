@@ -42,7 +42,7 @@ async def lifespan(_app: FastAPI):
 app = FastAPI(
     title="Twiggy Genie API",
     description="AI food-ordering platform with deterministic safety constraints, transactional cart/orders, SSE agent streaming, and remote Streamable HTTP MCP server.",
-    version="1.0.0",
+    version="10.1.0",
     lifespan=lifespan,
 )
 
@@ -81,7 +81,7 @@ def root():
     cur = get_settings()
     return {
         "name": cur.app_name,
-        "version": "1.0.0",
+        "version": "10.1.0",
         "status": "ok",
         "api_prefix": cur.api_prefix,
         "mcp_endpoint": cur.mcp_mount_path,

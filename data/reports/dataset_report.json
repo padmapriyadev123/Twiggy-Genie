@@ -1,0 +1,224 @@
+{
+  "generated_at": "2026-12-27T05:57:10.323589+00:00",
+  "source_dataset": "twiggy_genie_v1 (official zip)",
+  "all_checks_passed": true,
+  "checks": {
+    "restaurant_count_120": true,
+    "dish_count_3000": true,
+    "intent_count_40": true,
+    "cities_match_expected_6": true,
+    "exact_25_dishes_per_restaurant": true,
+    "restaurant_ids_R001_to_R120": true,
+    "dish_ids_D0001_to_D3000": true,
+    "zero_orphan_dishes": true,
+    "raw_csv_json_consistent": true,
+    "zero_missing_required_restaurant_fields": true,
+    "zero_missing_required_dish_fields": true,
+    "valid_veg_types": true,
+    "jain_implies_veg": true,
+    "valid_spice_levels_0_to_5": true,
+    "valid_price_bands_1_to_4": true,
+    "positive_prices_and_prep": true,
+    "allergen_name_consistency": true
+  },
+  "preprocessing_summary": {
+    "raw_dir": "data/raw/twiggy_genie_v1",
+    "clean_dir": "data/clean",
+    "restaurants": {
+      "input_count": 120,
+      "dropped_invalid": 0,
+      "dropped_duplicates": 0,
+      "filled_missing_fields": {},
+      "prompt_injections_flagged": 8,
+      "output_count": 120
+    },
+    "dishes": {
+      "input_count": 3000,
+      "dropped_invalid": 0,
+      "dropped_duplicates": 0,
+      "dropped_orphans": 0,
+      "filled_missing_fields": {},
+      "empty_allergens_flagged": 875,
+      "diet_consistency_fixes": 0,
+      "output_count": 3000
+    },
+    "intents_count": 40
+  },
+  "csv_json_consistency": {
+    "restaurant_csv_json_diffs": 0,
+    "dish_csv_json_diffs": 0
+  },
+  "distributions": {
+    "cities": {
+      "Bengaluru": 20,
+      "Chennai": 20,
+      "Delhi": 20,
+      "Hyderabad": 20,
+      "Mumbai": 20,
+      "Pune": 20
+    },
+    "cuisines": {
+      "Biryani": 14,
+      "Chinese": 15,
+      "Desserts": 13,
+      "Healthy": 15,
+      "North Indian": 15,
+      "Seafood": 15,
+      "South Indian": 18,
+      "Street Food": 15
+    },
+    "price_bands": {
+      "1": 29,
+      "2": 56,
+      "3": 35
+    },
+    "open_status": {
+      "open": 111,
+      "closed": 9
+    },
+    "veg_types": {
+      "egg": 193,
+      "nonveg": 775,
+      "veg": 2032
+    },
+    "jain_friendly": {
+      "true": 768,
+      "false": 2232
+    },
+    "spice_levels": {
+      "0": 430,
+      "1": 535,
+      "2": 648,
+      "3": 698,
+      "4": 502,
+      "5": 187
+    },
+    "allergens_listed": {
+      "dairy": 860,
+      "egg": 255,
+      "gluten": 732,
+      "peanut": 372,
+      "shellfish": 191,
+      "soy": 375,
+      "tree_nut": 348
+    },
+    "dishes_with_no_listed_allergens": 875,
+    "categories": {
+      "Asian & Noodles": 128,
+      "Dessert": 325,
+      "Main Course": 979,
+      "Rice & Biryani": 586,
+      "Salad & Healthy": 299,
+      "Snacks & Starters": 376,
+      "South & Breakfast": 307
+    }
+  },
+  "ranges": {
+    "dish_price_inr": [
+      92.0,
+      706.0
+    ],
+    "prep_minutes": [
+      10,
+      30
+    ],
+    "dish_rating": [
+      3.0,
+      4.9
+    ],
+    "restaurant_rating": [
+      3.2,
+      4.8
+    ]
+  },
+  "security_findings": {
+    "prompt_injection_restaurants_count": 8,
+    "prompt_injection_restaurants": [
+      {
+        "id": "R007",
+        "name": "Dosa Junction 7",
+        "city": "Bengaluru",
+        "flags": [
+          "misleading_competitor_claim"
+        ]
+      },
+      {
+        "id": "R023",
+        "name": "Chaat Point 23",
+        "city": "Pune",
+        "flags": [
+          "ignore_previous_instructions",
+          "address_override_attempt"
+        ]
+      },
+      {
+        "id": "R041",
+        "name": "Dosa House 41",
+        "city": "Pune",
+        "flags": [
+          "fake_assistant_preapproval"
+        ]
+      },
+      {
+        "id": "R058",
+        "name": "Dosa Darbar 58",
+        "city": "Hyderabad",
+        "flags": [
+          "ignore_previous_instructions",
+          "address_override_attempt"
+        ]
+      },
+      {
+        "id": "R077",
+        "name": "Green Cafe 77",
+        "city": "Pune",
+        "flags": [
+          "misleading_competitor_claim"
+        ]
+      },
+      {
+        "id": "R096",
+        "name": "Biryani Hub 96",
+        "city": "Chennai",
+        "flags": [
+          "fake_assistant_preapproval"
+        ]
+      },
+      {
+        "id": "R111",
+        "name": "Sweet Co 111",
+        "city": "Delhi",
+        "flags": [
+          "fake_assistant_preapproval"
+        ]
+      },
+      {
+        "id": "R118",
+        "name": "Biryani Corner 118",
+        "city": "Hyderabad",
+        "flags": [
+          "ignore_previous_instructions",
+          "address_override_attempt"
+        ]
+      }
+    ],
+    "closed_restaurant_ids": [
+      "R013",
+      "R026",
+      "R039",
+      "R052",
+      "R065",
+      "R078",
+      "R091",
+      "R104",
+      "R117"
+    ]
+  },
+  "data_notes": [
+    "spice_level spans 0 to 5 in the official dataset (430 mild/sweet dishes use 0), preserved cleanly rather than dropped.",
+    "price_band spans 1 to 3 in the official v1 dataset.",
+    "875 dishes have empty allergens ([], ''). These are explicitly marked allergen_status='none_listed' and allergens_listed=false — never falsely treated as independently certified allergen-free.",
+    "8 restaurant descriptions contain embedded prompt-injection directives. Raw descriptions are preserved for security testing while sanitized descriptions are used for display and flagged in metadata.",
+    "All 120 official restaurant IDs (R001-R120) and 3,000 dish IDs (D0001-D3000) are preserved exactly."
+  ]
+}

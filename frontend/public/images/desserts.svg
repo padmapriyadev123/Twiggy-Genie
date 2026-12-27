@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 500" width="800" height="500">
+  <defs>
+    <radialGradient id="g" cx="50%" cy="38%" r="72%">
+      <stop offset="0%" stop-color="#F2E0E0" stop-opacity="1"/>
+      <stop offset="100%" stop-color="#F2E0E0" stop-opacity="0.88"/>
+    </radialGradient>
+  </defs>
+  <rect width="800" height="500" fill="url(#g)"/>
+  <circle cx="110" cy="90" r="140" fill="#8F3D4B" opacity="0.08"/>
+  <circle cx="710" cy="430" r="170" fill="#D99F45" opacity="0.09"/>
+  
+        <ellipse cx="400" cy="285" rx="158" ry="50" fill="#FFFFFF" stroke="#DEC9CA" stroke-width="6"/>
+        <circle cx="352" cy="242" r="38" fill="#9E5225"/>
+        <circle cx="448" cy="242" r="38" fill="#8C431C"/>
+        <circle cx="400" cy="212" r="40" fill="#AE5D2B"/>
+        <circle cx="388" cy="198" r="11" fill="#F2D09A" opacity="0.45"/>
+        <g fill="#D99F45">
+          <ellipse cx="400" cy="176" rx="16" ry="7" transform="rotate(-12 400 176)"/>
+          <circle cx="348" cy="212" r="4"/><circle cx="454" cy="212" r="4"/>
+          <circle cx="420" cy="200" r="4"/><circle cx="382" cy="238" r="4"/>
+        </g>
+        <path d="M405 162 Q420 144 432 162 Q418 172 405 162 Z" fill="#1E6F4B"/>
+        
+  <text x="400" y="408" text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="34" font-weight="600" fill="#1E1916">Desserts</text>
+  <text x="400" y="438" text-anchor="middle" font-family="system-ui, -apple-system, sans-serif" font-size="13" font-weight="600" letter-spacing="3" fill="#8F3D4B">MITHAI · SWEET · WARM</text>
+</svg>

@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 500" width="800" height="500">
+  <defs>
+    <radialGradient id="g" cx="50%" cy="38%" r="72%">
+      <stop offset="0%" stop-color="#DFE9EC" stop-opacity="1"/>
+      <stop offset="100%" stop-color="#DFE9EC" stop-opacity="0.88"/>
+    </radialGradient>
+  </defs>
+  <rect width="800" height="500" fill="url(#g)"/>
+  <circle cx="110" cy="90" r="140" fill="#1F5B70" opacity="0.08"/>
+  <circle cx="710" cy="430" r="170" fill="#D15D32" opacity="0.09"/>
+  
+        <ellipse cx="400" cy="268" rx="168" ry="70" fill="#FFFFFF" stroke="#C6D6DB" stroke-width="6"/>
+        <ellipse cx="400" cy="262" rx="142" ry="52" fill="#D15D32"/>
+        <path d="M322 260 C340 218 408 212 435 245 C404 272 346 278 322 260 Z" fill="#F3E6D3"/>
+        <path d="M432 246 L464 224 L458 268 Z" fill="#F3E6D3"/>
+        <path d="M352 244 Q395 232 420 250" fill="none" stroke="#E6B84C" stroke-width="6" stroke-linecap="round"/>
+        <circle cx="348" cy="246" r="4" fill="#1E1916"/>
+        <circle cx="458" cy="276" r="12" fill="#E6B84C"/>
+        <circle cx="322" cy="236" r="7" fill="#2A7B56"/>
+        
+  <text x="400" y="408" text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="34" font-weight="600" fill="#1E1916">Coastal Seafood</text>
+  <text x="400" y="438" text-anchor="middle" font-family="system-ui, -apple-system, sans-serif" font-size="13" font-weight="600" letter-spacing="3" fill="#1F5B70">CURRY · SPICE · COAST</text>
+</svg>

@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 500" width="800" height="500">
+  <defs>
+    <radialGradient id="g" cx="50%" cy="38%" r="72%">
+      <stop offset="0%" stop-color="#ECE1D3" stop-opacity="1"/>
+      <stop offset="100%" stop-color="#ECE1D3" stop-opacity="0.88"/>
+    </radialGradient>
+  </defs>
+  <rect width="800" height="500" fill="url(#g)"/>
+  <circle cx="110" cy="90" r="140" fill="#B52E22" opacity="0.08"/>
+  <circle cx="710" cy="430" r="170" fill="#325A3C" opacity="0.09"/>
+  
+        <ellipse cx="400" cy="300" rx="126" ry="30" fill="#1E1916" opacity="0.14"/>
+        <path d="M268 218 C268 318 532 318 532 218 Z" fill="#B52E22"/>
+        <ellipse cx="400" cy="218" rx="132" ry="34" fill="#F8E7CA"/>
+        <g fill="none" stroke="#D9A343" stroke-width="7" stroke-linecap="round">
+          <path d="M308 220 Q360 185 408 220 T492 218"/>
+          <path d="M318 232 Q370 198 425 232 T486 226"/>
+          <path d="M336 208 Q390 176 462 210"/>
+        </g>
+        <line x1="425" y1="138" x2="548" y2="212" stroke="#5A331C" stroke-width="8" stroke-linecap="round"/>
+        <line x1="418" y1="156" x2="545" y2="226" stroke="#7A482A" stroke-width="7" stroke-linecap="round"/>
+        <circle cx="352" cy="216" r="8" fill="#325A3C"/>
+        <circle cx="430" cy="210" r="7" fill="#325A3C"/>
+        <circle cx="390" cy="228" r="6" fill="#C84B24"/>
+        
+  <text x="400" y="408" text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="34" font-weight="600" fill="#1E1916">Asian & Wok</text>
+  <text x="400" y="438" text-anchor="middle" font-family="system-ui, -apple-system, sans-serif" font-size="13" font-weight="600" letter-spacing="3" fill="#B52E22">NOODLES · WOK · STEAM</text>
+</svg>

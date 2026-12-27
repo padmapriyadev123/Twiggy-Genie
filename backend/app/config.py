@@ -2,6 +2,7 @@
 
 from __future__ import annotations
 
+import os
 import secrets
 from functools import lru_cache
 from pathlib import Path
@@ -12,7 +13,11 @@ from pydantic import field_validator, model_validator
 from pydantic_settings import BaseSettings, SettingsConfigDict
 
 PROJECT_ROOT = Path(__file__).resolve().parents[2]
-DEFAULT_DB_PATH = PROJECT_ROOT / "backend" / "twiggy_genie.db"
+DEFAULT_DB_PATH = (
+    Path("/tmp/twiggy_genie.db")
+    if os.getenv("VERCEL")
+    else PROJECT_ROOT / "backend" / "twiggy_genie.db"
+)
 
 
 class Settings(BaseSettings):
@@ -119,6 +124,8 @@ class Settings(BaseSettings):
         _add_host(self.render_external_url)
         _add_host(self.mcp_public_url)
         _add_host(self.mcp_server_url)
+        _add_host(os.getenv("VERCEL_URL", ""))
+        _add_host(os.getenv("VERCEL_PROJECT_PRODUCTION_URL", ""))
         return hosts
 
     @property
